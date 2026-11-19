@@ -1,0 +1,11 @@
+latls
+Copyright 2026 Kris Kwiatkowski
+
+This product includes software derived from embedded-tls
+(https://github.com/drogue-iot/embedded-tls, now
+https://github.com/embassy-rs/embedded-tls), version 0.16.x,
+licensed under the Apache License, Version 2.0.
+Copyright the embedded-tls contributors.
+
+Modifications by Kris Kwiatkowski include: PSA Crypto key schedule,
+native PKI, send policy, and other changes.

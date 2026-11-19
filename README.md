@@ -11,3 +11,7 @@ Applications targeting bare metal must register a platform entropy source with
 ## License
 
 Apache-2.0
+
+latls is derived from [embedded-tls](https://github.com/embassy-rs/embedded-tls)
+(Apache-2.0), forked from the 0.16.x line and substantially modified.
+See NOTICE.
